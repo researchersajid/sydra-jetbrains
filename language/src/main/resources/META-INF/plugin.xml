@@ -1,0 +1,43 @@
+<idea-plugin>
+  <id>com.researchersajid.sydra.language</id>
+  <version>1.0.6</version>
+  <idea-version since-build="242" until-build="261.*"/>
+  <name>Sydra Language Support</name>
+  <vendor email="developersajid.net@gmail.com" url="https://sydra-lang.vercel.app">Md. Sajedur Rahman</vendor>
+  <description><![CDATA[
+    <p>Language support for <b>Sydra</b> (.syd) in JetBrains IDEs and Android Studio:
+    syntax highlighting, code completion, hover documentation, live templates, brace matching, commenting,
+    and Run / Safe / Auto / Compile / Format actions using the Sydra executable.</p>
+    <p>Sydra is the language you already almost know — write in a familiar
+    Python / JavaScript / Dart / Rust / Go style and get familiar meaning.</p>
+    <p>Install Sydra first from <a href="https://sydra-lang.vercel.app">sydra-lang.vercel.app</a>,
+    then set the executable path in Settings | Sydra if it is not on your PATH.</p>
+  ]]></description>
+  <change-notes><![CDATA[<p>1.0.6 — First JetBrains / Android Studio release: highlighting, completion, live templates, Run action.</p>]]></change-notes>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <fileType name="Sydra" implementationClass="com.researchersajid.sydra.language.SydraFileType" fieldName="INSTANCE" language="Sydra" extensions="syd"/>
+    <lang.parserDefinition language="Sydra" implementationClass="com.researchersajid.sydra.language.SydraParserDefinition"/>
+    <lang.syntaxHighlighterFactory language="Sydra" implementationClass="com.researchersajid.sydra.language.SydraSyntaxHighlighterFactory"/>
+    <lang.commenter language="Sydra" implementationClass="com.researchersajid.sydra.language.SydraCommenter"/>
+    <lang.braceMatcher language="Sydra" implementationClass="com.researchersajid.sydra.language.SydraBraceMatcher"/>
+    <completion.contributor language="Sydra" implementationClass="com.researchersajid.sydra.language.SydraCompletionContributor"/>
+    <applicationService serviceImplementation="com.researchersajid.sydra.language.SydraSettings"/>
+    <applicationConfigurable parentId="tools" instance="com.researchersajid.sydra.language.SydraConfigurable" id="sydra.settings" displayName="Sydra"/>
+    <defaultLiveTemplates file="/liveTemplates/Sydra.xml"/>
+    <notificationGroup id="Sydra" displayType="BALLOON"/>
+    <lang.documentationProvider language="Sydra" implementationClass="com.researchersajid.sydra.language.SydraDocumentationProvider"/>
+  </extensions>
+  <actions>
+    <action id="Sydra.RunFile" class="com.researchersajid.sydra.language.RunSydraAction" text="Run Sydra File" description="Run the current .syd file with the Sydra executable">
+      <add-to-group group-id="ToolsMenu" anchor="last"/>
+      <add-to-group group-id="EditorPopupMenu" anchor="first"/>
+      <add-to-group group-id="ProjectViewPopupMenu" anchor="first"/>
+    </action>
+    <action id="Sydra.RunSafe" class="com.researchersajid.sydra.language.RunSafeAction" text="Run Sydra File (Safe Mode)"><add-to-group group-id="ToolsMenu" anchor="last"/></action>
+    <action id="Sydra.RunAuto" class="com.researchersajid.sydra.language.RunAutoAction" text="Run Sydra File (Auto Native)"><add-to-group group-id="ToolsMenu" anchor="last"/></action>
+    <action id="Sydra.Compile" class="com.researchersajid.sydra.language.CompileAction" text="Compile Sydra File to Native Executable"><add-to-group group-id="ToolsMenu" anchor="last"/></action>
+    <action id="Sydra.Format" class="com.researchersajid.sydra.language.FormatAction" text="Format Sydra File (Pretty)"><add-to-group group-id="ToolsMenu" anchor="last"/></action>
+    <action id="Sydra.Tutorial" class="com.researchersajid.sydra.language.OpenTutorialAction" text="Open Sydra Tutorial"><add-to-group group-id="ToolsMenu" anchor="last"/></action>
+  </actions>
+</idea-plugin>
