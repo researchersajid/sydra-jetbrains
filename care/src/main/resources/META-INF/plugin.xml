@@ -1,0 +1,33 @@
+<idea-plugin>
+  <id>com.researchersajid.sydra.care</id>
+  <version>1.0.2</version>
+  <idea-version since-build="242" until-build="261.*"/>
+  <name>Sydra Care - Eye Rest, Water &amp; Focus Reminders</name>
+  <vendor email="developersajid.net@gmail.com" url="https://sydra-lang.vercel.app">Md. Sajedur Rahman</vendor>
+  <description><![CDATA[
+    <p>Eye rest, water and focus reminders for developers in JetBrains IDEs and Android Studio:
+    20-20-20 eye breaks (default 20 min), drink-water reminders (default 45 min) and a
+    Pomodoro-style focus timer (default 25 min), with a gentle chime, a spoken voice reminder
+    (system voice, silent if unavailable) and notifications.</p>
+    <p>Set your own minutes for each reminder in the Sydra Care tool window.
+    No account, no tracking, no network.</p>
+  ]]></description>
+  <change-notes><![CDATA[<p>1.0.2 — First JetBrains / Android Studio release.</p>]]></change-notes>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <applicationService serviceImplementation="com.researchersajid.sydra.care.SydraCareSettings"/>
+    <applicationService serviceImplementation="com.researchersajid.sydra.care.SydraCareService"/>
+    <applicationConfigurable parentId="tools" instance="com.researchersajid.sydra.care.SydraCareConfigurable" id="sydra.care.settings" displayName="Sydra Care"/>
+    <toolWindow id="Sydra Care" anchor="right" factoryClass="com.researchersajid.sydra.care.SydraCareToolWindowFactory"/>
+    <notificationGroup id="Sydra Care" displayType="BALLOON"/>
+  </extensions>
+  <actions>
+    <group id="SydraCare.Group" text="Sydra Care" popup="true">
+      <add-to-group group-id="ToolsMenu" anchor="last"/>
+      <action id="SydraCare.PauseAll" class="com.researchersajid.sydra.care.PauseAllAction" text="Pause All Reminders"/>
+      <action id="SydraCare.ResumeAll" class="com.researchersajid.sydra.care.ResumeAllAction" text="Resume All Reminders"/>
+      <action id="SydraCare.ResetAll" class="com.researchersajid.sydra.care.ResetAllAction" text="Reset All Timers"/>
+      <action id="SydraCare.TestSound" class="com.researchersajid.sydra.care.TestSoundAction" text="Test Reminder Sound"/>
+    </group>
+  </actions>
+</idea-plugin>
