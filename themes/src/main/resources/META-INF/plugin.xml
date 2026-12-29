@@ -1,0 +1,74 @@
+<idea-plugin>
+  <id>com.researchersajid.sydra.themes</id>
+  <version>1.0.6</version>
+  <idea-version since-build="242" until-build="261.*"/>
+  <name>Sydra Themes</name>
+  <vendor email="developersajid.net@gmail.com" url="https://sydra-lang.vercel.app">Md. Sajedur Rahman</vendor>
+  <description><![CDATA[
+    <p><b>50 beautiful themes</b> for JetBrains IDEs and Android Studio — 34 dark and 16 light,
+    converted from the Sydra Themes VS Code collection, including the soft <b>Sydra Dark Cute</b> default.</p>
+    <p>Choose one in Settings | Appearance &amp; Behavior | Appearance | Theme, or use Tools | Sydra Themes | Next / Previous / Toggle Dark-Light.</p>
+  ]]></description>
+  <change-notes><![CDATA[<p>1.0.6 — First JetBrains / Android Studio release: all 50 Sydra themes.</p>]]></change-notes>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-dark-cute" path="/themes/sydra-dark-cute.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-iris" path="/themes/sydra-iris.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-midnight" path="/themes/sydra-midnight.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-abyss" path="/themes/sydra-abyss.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-ember" path="/themes/sydra-ember.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-forest" path="/themes/sydra-forest.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-ocean" path="/themes/sydra-ocean.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-rose" path="/themes/sydra-rose.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-royal" path="/themes/sydra-royal.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-carbon" path="/themes/sydra-carbon.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-neon" path="/themes/sydra-neon.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-dusk" path="/themes/sydra-dusk.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-glacier" path="/themes/sydra-glacier.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-crimson" path="/themes/sydra-crimson.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-amber" path="/themes/sydra-amber.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-mint" path="/themes/sydra-mint.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-lavender" path="/themes/sydra-lavender.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-slate" path="/themes/sydra-slate.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-volcano" path="/themes/sydra-volcano.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-aurora" path="/themes/sydra-aurora.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-coffee" path="/themes/sydra-coffee.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-sakura-dark" path="/themes/sydra-sakura-dark.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-deep-sea" path="/themes/sydra-deep-sea.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-graphite" path="/themes/sydra-graphite.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-twilight" path="/themes/sydra-twilight.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-plum" path="/themes/sydra-plum.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-matcha" path="/themes/sydra-matcha.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-indigo" path="/themes/sydra-indigo.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-coral" path="/themes/sydra-coral.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-sapphire" path="/themes/sydra-sapphire.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-jade" path="/themes/sydra-jade.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-nebula" path="/themes/sydra-nebula.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-pistachio" path="/themes/sydra-pistachio.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-velvet" path="/themes/sydra-velvet.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-daylight" path="/themes/sydra-daylight.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-paper" path="/themes/sydra-paper.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-sky-light" path="/themes/sydra-sky-light.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-blossom" path="/themes/sydra-blossom.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-meadow" path="/themes/sydra-meadow.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-sand" path="/themes/sydra-sand.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-mist" path="/themes/sydra-mist.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-peach" path="/themes/sydra-peach.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-lilac" path="/themes/sydra-lilac.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-aqua-light" path="/themes/sydra-aqua-light.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-lemon" path="/themes/sydra-lemon.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-porcelain" path="/themes/sydra-porcelain.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-cream" path="/themes/sydra-cream.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-mint-light" path="/themes/sydra-mint-light.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-lavender-light" path="/themes/sydra-lavender-light.theme.json"/>
+    <themeProvider id="com.researchersajid.sydra.themes.sydra-rose-light" path="/themes/sydra-rose-light.theme.json"/>
+  </extensions>
+  <actions>
+    <group id="SydraThemes.Group" text="Sydra Themes" popup="true">
+      <add-to-group group-id="ToolsMenu" anchor="last"/>
+      <action id="SydraThemes.Next" class="com.researchersajid.sydra.themes.NextThemeAction" text="Next Theme"/>
+      <action id="SydraThemes.Previous" class="com.researchersajid.sydra.themes.PreviousThemeAction" text="Previous Theme"/>
+      <action id="SydraThemes.Toggle" class="com.researchersajid.sydra.themes.ToggleDarkLightAction" text="Toggle Dark / Light"/>
+    </group>
+  </actions>
+</idea-plugin>
